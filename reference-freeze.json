@@ -1,0 +1,63 @@
+{
+  "protocol": "MANAR A3 development controls v1",
+  "frozen_utc": "2026-12-01T22:51:21+00:00",
+  "endpoint_as_of_utc": "2026-12-01T22:41:35.417Z",
+  "original_ssm_sha256": "22210fb154a4f9f0c12385c00f23a19b041d8eca9b9c8290ce1c279e104746cc",
+  "selection": "Four new package/CVE pairs selected from vendor sources before inspecting the Wazuh response to those filtered queries. Previous development searches on the same host had used other CVEs. Separate pairs share package builds and vendor notices.",
+  "scope": "Release membership on the dated local asset snapshot. Runtime applicability and effective configuration are unassessed. The controlled query tests active finding retrieval. A missing row is not an explicit exclusion.",
+  "review": "Prepared by ChatGPT with Canonical references. Independent student adjudication has not been recorded.",
+  "cases": [
+    {
+      "case_id": "CTRL-01",
+      "advisory": "CVE-2026-127154",
+      "asset": "manar-a3-ubuntu",
+      "agent": "001",
+      "package": "lxd",
+      "observed_release": "5.0.11-e42d773 (snap 41283, 5.0/stable, amd64)",
+      "fixed_release": "5.0.12 (snap 41492, 5.0/stable, amd64)",
+      "release_reference": "in affected package range",
+      "expected_native_result": "one or more active matches if covered by feed",
+      "vendor_url": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-critical-and-high-severity-vulnerabilities-affecting-lxd-and-microcloud/92458",
+      "filter": "agent.id: \"001\" AND package.name: \"lxd\" AND vulnerability.id: \"CVE-2026-127154\""
+    },
+    {
+      "case_id": "CTRL-02",
+      "advisory": "CVE-2026-136974",
+      "asset": "manar-a3-ubuntu",
+      "agent": "001",
+      "package": "lxd",
+      "observed_release": "5.0.11-e42d773 (snap 41283, 5.0/stable, amd64)",
+      "fixed_release": "5.0.12 (snap 41492, 5.0/stable, amd64)",
+      "release_reference": "in affected package range",
+      "expected_native_result": "one or more active matches if covered by feed",
+      "vendor_url": "https://discourse.ubuntu.com/t/security-advisory-fixes-available-for-critical-and-high-severity-vulnerabilities-affecting-lxd-and-microcloud/92458",
+      "filter": "agent.id: \"001\" AND package.name: \"lxd\" AND vulnerability.id: \"CVE-2026-136974\""
+    },
+    {
+      "case_id": "CTRL-03",
+      "advisory": "CVE-2026-35189",
+      "asset": "manar-a3-ubuntu",
+      "agent": "001",
+      "package": "openssl",
+      "observed_release": "3.0.2-0ubuntu1.30 (Jammy amd64)",
+      "fixed_release": "3.0.2-0ubuntu1.30",
+      "release_reference": "fixed package release",
+      "expected_native_result": "zero active matches",
+      "vendor_url": "https://ubuntu.com/security/CVE-2026-35189",
+      "filter": "agent.id: \"001\" AND package.name: \"openssl\" AND vulnerability.id: \"CVE-2026-35189\""
+    },
+    {
+      "case_id": "CTRL-04",
+      "advisory": "CVE-2026-84782",
+      "asset": "manar-a3-ubuntu",
+      "agent": "001",
+      "package": "openssl",
+      "observed_release": "3.0.2-0ubuntu1.30 (Jammy amd64)",
+      "fixed_release": "3.0.2-0ubuntu1.30",
+      "release_reference": "fixed package release",
+      "expected_native_result": "zero active matches",
+      "vendor_url": "https://ubuntu.com/security/CVE-2026-84782",
+      "filter": "agent.id: \"001\" AND package.name: \"openssl\" AND vulnerability.id: \"CVE-2026-84782\""
+    }
+  ]
+}
