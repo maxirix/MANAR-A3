@@ -1,0 +1,6 @@
+case	package	CVE	package_reference	native_hits	capture_saved_UTC	dashboard_text	screenshot
+CTRL-01	lxd	CVE-2026-127154	in affected package range	0	2026-12-01T22:53:23+00:00	CTRL-01.txt	CTRL-01.jpg
+CTRL-02	lxd	CVE-2026-136974	in affected package range	0	2026-12-01T22:53:33+00:00	CTRL-02.txt	CTRL-02.jpg
+CTRL-03	openssl	CVE-2026-35189	fixed package release	0	2026-12-01T22:53:42+00:00	CTRL-03.txt	CTRL-03.jpg
+CTRL-04	openssl	CVE-2026-84782	fixed package release	0	2026-12-01T22:53:51+00:00	CTRL-04.txt	CTRL-04.jpg
+RETRIEVAL	lxd	CVE-2026-9639	post-hoc search-path check	1	2026-12-01T22:54:01+00:00	RETRIEVAL.txt	RETRIEVAL.jpg
