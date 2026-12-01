@@ -1,0 +1,5 @@
+fixture	package	revision	architecture	compared_to_fixed_revision
+control_01	libssl3	3.0.2-0ubuntu1.7	amd64	earlier
+control_02	libssl3	3.0.2-0ubuntu1.8	amd64	fixed_or_later
+control_03	openssl	3.0.2-0ubuntu1.6	amd64	earlier
+control_04	openssl	3.0.2-0ubuntu1.8	amd64	fixed_or_later
